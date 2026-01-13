@@ -76,10 +76,3 @@ The script generates a summary including:
 * Protocol distribution
 * Number of anomaly packets
 
-## Author
-
-**Your Name** – Aspiring Data Analyst / Network Traffic Analyst
-
-## License
-
-This project is open-source
